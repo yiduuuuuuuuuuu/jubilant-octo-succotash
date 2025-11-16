@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Portfolio - Yididiya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Yididiya</h1>
+                <p>Visual Artist</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content">
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Welcome to My Artistic Journey</h1>
+                    <p>12th Grade Visual Artist from Ethiopia exploring the beauty of life through colors and creativity</p>
+                    <button class="cta-button"><a href="#gallery" class="ga-ctn">View My Work</a></button>
+                </div>
+                <div class="hero-image">
+                    <div class="artist-illustration">
+                        <div class="paint-brush"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hello! I'm Yididya, a passionate 12th-grade visual artist from Ethiopia. My work explores themes of Ethiopian culture, nature, and human emotions through various mediums including watercolor, acrylic, and traditional art forms.</p>
+                        <p>I've been creating art since I was 7 years old, inspired by the rich cultural heritage and beautiful landscapes of Ethiopia. My portfolio showcases my journey from traditional Ethiopian paintings to modern artistic expressions.</p>
+                        <div class="skills">
+                            <h3>Skills</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Watercolor</span>
+                                <span class="skill-tag">Acrylic Painting</span>
+                                <span class="skill-tag">Traditional Art</span>
+                                <span class="skill-tag">Ethiopian Motifs</span>
+                                <span class="skill-tag">Mixed Media</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <img class="aluu" src="Ava.jpg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2>My Artwork</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="painting">
+                        <div class="artwork-placeholder">
+                            <img class="just" src="highlands.jpg">
+                        </div>
+                        <div class="artwork-info">
+                            <h3>Ethiopian Highlands</h3>
+                            <p>Watercolor on paper</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="digital">
+                        <div class="artwork-placeholder">
+                            <img class="just" src="abst1.jpg">
+                        </div>
+                        <div class="artwork-info">
+                            <h3>Inner Reflection</h3>
+                          <p>Digital illustration</p> 
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="sketch">
+                        <div class="artwork-placeholder">
+             <img class="just" src="pencil1.jpg">
+                         </div>
+                         <div class="artwork-info">
+                           <h3>City Life</h3>
+                           <p>Pencil on paper</p>
+                         </div>
+                     </div>
+                    <div class="gallery-item" data-category="painting">
+                        <div class="artwork-placeholder">
+             <img class="just" src="heri3.jpg">
+                        </div>
+                        <div class="artwork-info">
+                            <h3>Ethiopian Heritage</h3>
+                            <p>Traditional painting</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="digital">
+                        <div class="artwork-placeholder">
+            <img class="just" src="digital2.jpg">
+                        </div>
+                        <div class="artwork-info">
+                            <h3>Fantasy World</h3>
+                            <p>Digital painting</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="sketch">
+                        <div class="artwork-placeholder">
+            <img class="just" src="charcoal.jpg">
+                        </div>
+                        <div class="artwork-info">
+                            <h3>Human Form</h3>
+                            <p>Charcoal on paper</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="blog" class="blog">
+  <div class="container">
+    <h2>My Blog</h2>
+    <p class="intro">Short thoughts and stories from my art journey.</p>
+
+    <div class="post">
+      <h3>The Beauty of Simplicity</h3>
+      <p>Sometimes the smallest brushstroke tells the biggest story. Art doesn’t need to be perfect — it just needs to be true.</p>
+    </div>
+
+    <div class="post">
+      <h3>Colors of Ethiopia</h3>
+      <p>I love painting our landscapes because every mountain and cloud has its own emotion. It feels alive.</p>
+    </div>
+
+    <div class="post">
+      <h3>Why I Draw Daily</h3>
+      <p>Drawing every day keeps me peaceful and helps me grow. It’s not about perfection, it’s about passion.</p>
+    </div>
+  </div>
+</section>
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always excited to collaborate on new projects and discuss art. Feel free to reach out!</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="icon">📧</span>
+                                <span>yididiya.artist@email.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="icon">📱</span>
+                                <span>0908765435 Available for commissions</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="icon">📍</span>
+                                <span>Based in Addis Ababa, Ethiopia</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <section class="map-section">
+                    <h3>Find Us in Akaki</h3>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.456785270791!2d38.74817231477433!3d9.019776491952495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85f41b7c1c71%3A0xe9c3b0e0222d6c32!2sAkaki%2C%20Addis%20Ababa%2C%20Ethiopia!5e0!3m2!1sen!2sus!4v1697000000000" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </section>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <h3>Yididiya</h3>
+                        <p>Visual Artist</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Behance</a>
+                        <a href="#" class="social-link">ArtStation</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Yididiya. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    <script>
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = 1;
+              entry.target.style.transition = "opacity 1s ease-in-out";
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        sections.forEach(section => {
+          section.style.opacity = 0;
+          observer.observe(section);
+        });
+    </script>
+<script>
+const hamburger = document.querySelector('.hamburger');
+const navMenu = document.querySelector('.nav-menu');
+const navLinks = document.querySelectorAll('.nav-link');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navMenu.classList.toggle('active');
+});
+navLinks.forEach(link => 
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    navMenu.classList.remove('active');
+  })
+);
+</script>
+</body>
+</html>
